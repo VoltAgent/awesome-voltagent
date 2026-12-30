@@ -181,6 +181,7 @@ Click the [VoltAgent Console](https://console.voltagent.dev) link in your termin
 
 ## Complete Applications
 - [GitHub Repo Analyzer](https://github.com/VoltAgent/voltagent/tree/main/examples/github-repo-analyzer/) - Full-featured repository analysis agent
+- [AQVEN](https://github.com/lastonoga/AQVEN) - Open-source TypeScript probe, evaluation, and durable pipeline platform built on `@voltagent/core` with a local Studio UI, Golden & stability matrix evaluation (`pass^m`, partition ARI), async batch DAGs, an MCP server (`aqven mcp`), and 6 coding-agent skills ([aqvenstudio.com](https://aqvenstudio.com/))
 
 ## Agents
 - [Overview](https://voltagent.dev/docs/agents/overview/) - Understanding agents in VoltAgent
